@@ -1,7 +1,5 @@
 # Embedded C TDD Kit (Host & AVR)
 
-Copyright (c) 2026 AP24110010769 <banavathuramkumar@gmail.com> - MIT License
-
 A multi-platform Embedded C99 Test-Driven Development (TDD) starter project supporting:
 
 1. **Host machine** (Windows, Linux, macOS) for fast local development and unit testing.
